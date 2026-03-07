@@ -20,8 +20,6 @@ def mean_median_mode(x):
             median = float(x[n_elements // 2])
         elif n_elements % 2 == 0:
             median = (x[(n_elements-1) // 2] + x[n_elements // 2])/2
-        
-        # 
 
         element_counts = {}
         for idx in range(0, n_elements):
