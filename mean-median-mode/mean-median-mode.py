@@ -10,6 +10,9 @@ def mean_median_mode(x):
 
     mean = np.mean(x)
     median = np.median(x)
-    mode = float(Counter(x).most_common(1)[0][0])
+
+    counts = Counter(x)
+    max_count = max(counts.values())
+    mode = min([k for k, v in counts.items() if v == max_count])
 
     return (mean, median, mode)
